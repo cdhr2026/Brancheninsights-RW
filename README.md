@@ -1,2 +1,2 @@
 # Brancheninsights-RW
-Automatisierte Markt- und Branchenupdates für DP SALES
+Automatisierte Markt- und Branchenupdates für RheinWest
